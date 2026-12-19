@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Sophia Lee">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4f46e5"/><stop offset="1" stop-color="#312e81"/></linearGradient></defs>
+  <rect width="200" height="200" rx="100" fill="url(#g)"/>
+  <circle cx="59" cy="141" r="62" fill="#ffffff" opacity="0.08"/>
+  <circle cx="141" cy="64" r="48" fill="#ffffff" opacity="0.10"/>
+  <text x="100" y="100" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="72" font-weight="700" letter-spacing="2">SL</text>
+</svg>
